@@ -1,152 +1,419 @@
-# Pixonical 4.4.4
+# Pixonical 4.9.5
 
-An offline Android media editor: retro digital camera, photo, video, audio, PDF and music
-visualiser studios, plus single-purpose tools. All processing happens on the device.
-Pixonical is the upgrade of Media Studio 3.0 and keeps its application ID, so it installs over it
-when both are signed with the same key.
+### A complete offline media creation and editing studio for Android.
 
-## Verification status — read this first
+Pixonical is an offline Android media editor bringing together retro digital photography, photo editing, video production, audio editing, PDF utilities, music visualisation and everyday media tools in one application.
 
-**Version 4.4.4 has not been built with the Android SDK and has not been run on a device or
-emulator.** The plain-JVM tests were run; Android code was only reviewed. The APK size has not
-been measured. If the build reports errors, send back the first messages (file, line and text).
+Designed around privacy, creative freedom and on-device processing, Pixonical gives you a collection of powerful media tools without depending on cloud services.
 
-Build with `./gradlew testDebugUnitTest assembleRelease`; the APK is in
-`app/build/outputs/apk/release/`. See [docs/CHANGES_4.4.3.md](docs/CHANGES_4.4.3.md).
+Pixonical is the evolution of Media Studio 3.0 and retains its original application ID, allowing upgrades over existing installations when signed with the same key.
 
-## Documents
+---
 
-- [Changes in 4.4.1](docs/CHANGES_4.4.1.md)
-- [Changes in 4.4.0](docs/CHANGES_4.4.0.md)
-- [Changes in 4.2.0](docs/CHANGES_4.2.0.md)
-- [Build instructions](docs/BUILD.md)
-- [Testing report](docs/TESTING_REPORT.md)
-- [Performance report](docs/PERFORMANCE_REPORT.md)
-- [Known limitations](docs/KNOWN_LIMITATIONS.md)
-- [Asset and library licences](docs/ASSET_LICENSES.md)
+## Overview
 
-## New in 4.0.2
-- Perspective: four independent handles with a live homography preview, vertical/horizontal correction sliders.
-- Stretch: brush-based Liquify (Warp, Swirl left/right, Squeeze, Inflate, Restore) with undo/redo and reset.
-- Effects with real thumbnails; shared zoom/pan with spring settle; monochrome editor icons; categorised Settings.
-- GIF Maker: one video or several pictures, reorder, text and emoji stickers (drag, size, colour) drawn into every frame.
-- Digicam gallery: full-screen swipeable viewer with share, edit, save and delete.
-- Quick tools start only after the bottom button is pressed.
+Pixonical combines multiple creative studios and single-purpose utilities into one application.
 
-## New in 4.0.1
+- Retro digital camera with original camera-inspired looks.
+- Advanced photo editing studio.
+- Multi-track video editing and exporting.
+- Audio editing and processing.
+- PDF creation and page management.
+- Music visualisation and audio-to-video creation.
+- Dedicated tools for image, video and audio processing.
+- Collage and ASCII art creation.
 
-- Pixonical name, launcher icon and home wordmark; rose-pink accent on graphite, dark by default,
-  with a light theme
-- Colour tool icons in circular containers
-- Retro digicam: a live camera with 53 original looks, strength, flash, timer, grid, zoom,
-  exposure, date stamp, hold or slider comparison, and saving without a watermark. Looks can also
-  be applied to an existing photo.
-- Photo and video selection screens with folders, search and sorting; blank canvas
-- 602 stickers in 24 categories with search, favourites and recent; flip for video stickers
-- Reworked loading and audio-to-video export for speed; not yet timed on a phone
-  (see the performance report)
+**Completely offline.** All media processing takes place locally on the device.
 
-## The studios
+---
 
-Editors have a preview, a contextual toolbar that follows the selection, undo/redo (60 steps)
-and an export panel.
+# Studios
 
-### Photo
+## 1. Retro Digicam
 
-- Selection screen, system file picker, or blank canvas in preset and custom sizes
-- Crop, perspective correction, resize, stretch, rotate, flip, canvas shape and background
-- 14 adjustments, 32 filters, 25 effects; hold or slide to compare with the original
-- Text with 24 bundled and 4 device fonts: colour, gradient, bold, italic, alignment, outline,
-  shadow, background box, letter and line spacing
-- Stickers; extra photos as layers; move, scale, rotate, flip, opacity, order, duplicate
-- 9 brush styles and an eraser, and brush-on blur or pixelate
-- Background removal
-- Export as JPEG, PNG or WebP with quality, size and target file size. Saved pictures carry no
-  location or camera metadata.
+Rediscover the character of vintage digital photography.
 
-### Video
+- Live camera with 53 original looks.
+- Strength adjustment and flash.
+- Timer, grid, zoom and exposure controls.
+- Date stamping.
+- Hold or slider comparison.
+- Save photographs without watermarks.
+- Apply camera looks to existing photographs.
+- Full-screen gallery with swipe navigation.
+- Share, edit, save and delete photographs.
+- Favourite filters and film texture effects, including grain, colour speckle and dust.
 
-- Timeline with a main clip track, overlay items and sounds
-- Trim, split, duplicate, reorder, merge, reverse, speed from 0.25× to 8×
-- Frame shapes, crop, position, scale, rotation, flip, opacity
-- Adjustments, filters and effects per clip, with hold to compare
-- 17 transitions; 12 entry and exit animations for clips, text, stickers and pictures
-- Import sound, extract it from video, replace, mute, volume and fades
-- Export MP4 (480p to 2160p, 24 to 60 fps, H.264 or HEVC, quality or target size), GIF,
-  the current frame, or sound only
+## 2. Photo Editor
 
-### Audio
+A complete image editing environment with layers, adjustments and creative effects.
 
-- Join several sounds, split, keep or cut out a selected part, reorder, add silence
-- Volume, fades, speed with or without pitch change
-- Noise removal with a learned noise profile and comparison with the original
-- Export as AAC (.m4a), WAV or FLAC
+**Canvas and transformations**
+- Crop, resize, rotate and flip.
+- Perspective correction.
+- Stretch and Liquify tools.
+- Canvas shapes and backgrounds.
+- Preset and custom canvas dimensions.
 
-### PDF
+**Adjustments and effects**
+- 14 adjustments.
+- 32 filters.
+- 25 effects.
+- Motion blur, VHS and Pixelate effects.
+- Pixel dithering and colour palettes.
+- Colour extractor.
+- Original-image comparison.
 
-- Create a PDF from pictures; combine, reorder, rotate, duplicate and delete pages
-- Save pages as pictures, or extract embedded pictures
+**Text and typography**
+- 24 bundled fonts and 4 device fonts.
+- Text colour and gradients.
+- Bold, italic and alignment.
+- Outlines and shadows.
+- Background boxes.
+- Letter and line spacing.
 
-### Visualiser (audio to video)
+**Creative elements**
+- 602 stickers across 24 categories.
+- Search, favourites and recent stickers.
+- Additional photographs as layers.
+- Layer movement, scaling, rotation and flipping.
+- Opacity, ordering and duplication.
+- Nine brush styles and an eraser.
+- Brush-based blur and pixelation.
+- Background removal.
 
-- 17 animated styles with colours or a picture background, titles and progress bar
-- 16:9, 9:16, 1:1 and 4:5; 480p to 1440p at 24, 30 or 60 fps
+**Export**
+- JPEG, PNG and WebP.
+- Quality and dimension controls.
+- Target file size.
+- Saved images contain no location or camera metadata.
 
-## Tools
+## 3. Video Editor
 
-The **Tools** screen has search and filters: background removal, image and video compression and
-resizing, format conversion, metadata removal, frame extraction, GIF tools, speed, audio noise
-removal and volume, media information and before / after comparison.
+A timeline-based video editing environment with multiple creative controls.
 
-## Background removal
+- Main clip track, overlays and audio.
+- Trim, split, duplicate and reorder.
+- Merge and reverse clips.
+- Playback speed from 0.25× to 8×.
+- Frame shapes and cropping.
+- Position, scale, rotation and opacity.
+- Adjustments, filters and effects per clip.
+- 17 transitions.
+- 12 entry and exit animations.
+- Animated text, stickers and pictures.
+- Import audio or extract it from video.
+- Replace, mute and control audio volume.
+- Audio fades.
+- Beat markers imported from the Audio Editor.
+- Timeline markers and beat-based cutting.
 
-It uses classical image analysis (GrabCut and a guided filter), not AI. Draw a box tightly around
-the subject, then use **Restore**, **Erase**, **Magic tap**, **Smart keep** and **Smart remove**.
-Hair, glass and subjects coloured like their background need manual touching up.
+**Export formats and settings**
+- MP4.
+- GIF.
+- Current video frame.
+- Audio only.
+- 480p to 2160p.
+- 24 to 60 FPS.
+- H.264 and HEVC.
+- Quality and target file size controls.
 
-## Privacy and permissions
+## 4. Audio Editor
 
-- The manifest removes `INTERNET` and `ACCESS_NETWORK_STATE`, including any a library might add.
-  Check this under **Merged Manifest** in Android Studio after the first sync.
-- No accounts, advertising, analytics, tracking, AI, cloud processing or downloads.
-- `READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO` (with selected-only access on Android 14+), or
-  `READ_EXTERNAL_STORAGE` up to Android 12L: only to list photos and videos on the selection
-  screens. `READ_MEDIA_AUDIO` (same fallback) lists sounds in the audio browser. If refused, the
-  system file picker still works.
-- `CAMERA`: asked for when the camera screen is opened.
-- `WRITE_EXTERNAL_STORAGE`: Android 9 and older only, to save camera photos to the gallery.
-- Originals are only read. Temporary files are removed after jobs and at app start.
-- Waveforms are remembered in the app cache (at most 200) as loudness numbers under hashed file
-  names. Clearing the app cache removes them.
+Tools for editing and processing sound directly on your device.
 
-## Where results go
+- Join multiple audio files.
+- Split and reorder audio.
+- Keep or remove selected portions.
+- Add silence.
+- Volume adjustment.
+- Fade in and fade out.
+- Playback speed adjustment with or without pitch changes.
+- Noise removal using a learned noise profile.
+- Compare processed audio with the original.
 
-Finished files from the editors and tools are kept in the app's private storage and listed in
-**History**. Use **Save** to copy one elsewhere, or set an export folder in **Settings**.
-**Uninstalling the app removes the private copies.** Camera photos go to the phone's gallery.
+**Beat markers**
+- Tap to create markers.
+- Nudge marker positions.
+- Snap to audio peaks.
+- Suggest beat positions.
+- Save markers as JSON, CSV or TXT.
+- Import beat markers into the Video Editor.
 
-## Project layout
+**Export**
+- AAC (.m4a)
+- WAV
+- FLAC
 
+## 5. PDF Studio
+
+Create and manage PDF documents from images.
+
+- Create PDFs from pictures.
+- Combine pages.
+- Reorder pages.
+- Rotate and duplicate pages.
+- Delete individual pages.
+- Save PDF pages as pictures.
+- Extract embedded pictures.
+
+## 6. Music Visualiser
+
+Turn audio into animated videos.
+
+- 17 animated visualisation styles.
+- Custom colours and picture backgrounds.
+- Titles and progress bars.
+- Multiple aspect ratios: 16:9, 9:16, 1:1 and 4:5.
+- 480p to 1440p.
+- 24, 30 and 60 FPS export options.
+
+---
+
+# Additional Tools
+
+The Tools screen provides searchable and filterable single-purpose utilities.
+
+Available tools include:
+
+- Background removal.
+- Image compression and resizing.
+- Video compression and resizing.
+- Image and video format conversion.
+- Metadata removal.
+- Video frame extraction.
+- GIF creation and editing.
+- Media speed adjustment.
+- Audio noise removal.
+- Audio volume adjustment.
+- Media information.
+- Before-and-after comparison.
+
+## Collage Maker
+
+Create visual compositions using photographs and creative layouts.
+
+- Canvas shape selection.
+- Outline shapes including circles, hearts and stars.
+- Scatter layouts.
+- Freestyle composition mode.
+- Icon-based canvas and layout selection.
+
+## ASCII Maker
+
+Create ASCII-style artwork using text-based visual representations.
+
+---
+
+# Background Removal
+
+Pixonical uses classical image-processing techniques rather than cloud-based or AI-powered background removal.
+
+The implementation uses:
+
+- GrabCut segmentation.
+- Guided filtering.
+
+Available refinement tools:
+
+- Restore.
+- Erase.
+- Magic Tap.
+- Smart Keep.
+- Smart Remove.
+
+For better results, draw a selection box tightly around the subject before refining the edges.
+
+Hair, transparent glass and subjects with colours similar to their backgrounds may require manual refinement.
+
+---
+
+# Privacy & Security
+
+Privacy is a core design consideration in Pixonical.
+
+Pixonical is designed to work offline, without depending on external AI services or cloud processing.
+
+### Network permissions
+
+- The Android manifest removes `INTERNET` and `ACCESS_NETWORK_STATE` permissions, including permissions potentially introduced by libraries.
+- The merged manifest should be checked in Android Studio after project synchronisation.
+
+### What Pixonical does not use
+
+- No user accounts.
+- No advertising.
+- No analytics.
+- No tracking.
+- No cloud processing.
+- No AI services.
+- No external downloads.
+
+### Android permissions
+
+| Permission | Purpose |
+|---|---|
+| READ_MEDIA_IMAGES | Access photographs in the media selection screen |
+| READ_MEDIA_VIDEO | Access videos in the media selection screen |
+| READ_MEDIA_AUDIO | List audio files in the audio browser |
+| READ_EXTERNAL_STORAGE | Compatibility with older Android versions |
+| CAMERA | Access the camera when the camera screen is opened |
+| WRITE_EXTERNAL_STORAGE | Save camera photographs on Android 9 and older |
+
+On Android 14 and newer, selected-only media access is supported.
+
+If media permissions are refused, the Android system file picker remains available.
+
+### Local data handling
+
+- Original media files are only read.
+- Temporary files are removed after processing jobs and during application startup.
+- Waveform information is cached locally.
+- The waveform cache holds a maximum of 200 entries.
+- Cached waveform data consists of loudness values stored under hashed filenames.
+- Clearing the application cache removes the waveform cache.
+
+---
+
+# File Storage & Export
+
+Completed files from editors and tools are stored in the application's private storage and listed in **History**.
+
+Users can:
+
+- Save finished files elsewhere using the Save option.
+- Configure an export folder through Settings.
+- Access camera photographs directly from the phone's gallery.
+
+**Important:** Uninstalling Pixonical removes files stored in its private application storage. Export important files before uninstalling.
+
+---
+
+# Project Architecture
+
+Pixonical is organised into separate modules for the interface, processing engines and supporting functionality.
+
+```text
+Pixonical/
+│
+├── app/
+│   └── Compose interface, home, camera,
+│       selection screens, studios and tools
+│
+├── core/
+│   └── Jobs, files, settings, history,
+│       undo and device profiles
+│
+├── image-engine/
+│   └── Layers, rendering, filters, effects,
+│       text, stickers, camera looks,
+│       background removal
+│
+├── video-engine/
+│   └── Timeline, OpenGL ES compositor,
+│       export, GIF and visualiser
+│
+├── audio-engine/
+│   └── Decoding, mixing, playback,
+│       waveforms, noise reduction,
+│       AAC, FLAC and WAV output
+│
+├── pdf-engine/
+│   └── PDF writing, rendering,
+│       page arrangement, merging
+│       and image extraction
+│
+└── tools/
+    └── Emoji sticker pack generation
 ```
-app/            Compose interface: home, camera, selection screens, studios, tools
-core/           Jobs, files, settings, history, undo, device profile
-image-engine/   Layers, rendering, filters, effects, text, stickers, camera looks, background removal
-video-engine/   Timeline, OpenGL ES compositor, export, GIF, visualiser
-audio-engine/   Decoding, mixing, playback, waveforms, noise reduction, AAC/FLAC/WAV output
-pdf-engine/     PDF page writer, page renderer, page arranging, merge and extraction
-tools/          Script that rebuilds the emoji sticker pack
+
+Dependency and library versions are maintained in:
+
+`gradle/libs.versions.toml`
+
+---
+
+# Build Instructions
+
+Pixonical is an Android Studio project using Gradle.
+
+### Requirements
+
+- Android Studio.
+- Android SDK.
+- Compatible JDK.
+- Gradle wrapper included in the project.
+
+### Run tests
+
+```bash
+./gradlew testDebugUnitTest
 ```
 
-Versions are listed in `gradle/libs.versions.toml`.
+### Build release APK
 
+```bash
+./gradlew assembleRelease
+```
 
-## Added in this revision
+### Build tests and release APK together
 
-- Home screen studios: Collage maker, ASCII maker.
-- Photo editor panels: Motion blur, VHS, Pixelate (with dithering and palettes), Color extractor. The same effects have settings in the Video editor's Effects panel.
-- Beat marker: Audio editor "Beats" panel (tap to mark, nudge, snap to peak, suggest, save as JSON/CSV/TXT); the Video editor imports the marks, shows them on the timeline and can cut clips on them.
-- Color extractor: "From photo" in every colour picker.
-- Collage: icon tiles for the canvas shape, outlines (circle, heart, star, ...), scatter layouts and a freestyle mode.
-- Digicam: favourite filters (newest first) and a film texture pass (clumpy grain, colour speckle, dust).
+```bash
+./gradlew testDebugUnitTest assembleRelease
+```
 
-Not compiled in the authoring environment (no Android SDK): build and run the tests before shipping.
+The generated release APK is normally located at:
+
+```text
+app/build/outputs/apk/release/
+```
+
+On Windows, use:
+
+```cmd
+gradlew.bat testDebugUnitTest assembleRelease
+```
+
+Build success and device compatibility should be verified before publishing a release.
+
+---
+
+# Documentation
+
+Additional technical documentation is maintained in the `docs/` directory.
+
+- [Build Instructions](docs/BUILD.md)
+- [Testing Report](docs/TESTING_REPORT.md)
+- [Performance Report](docs/PERFORMANCE_REPORT.md)
+- [Known Limitations](docs/KNOWN_LIMITATIONS.md)
+- [Asset and Library Licences](docs/ASSET_LICENSES.md)
+- [Change History](docs/)
+
+---
+
+# Version Information
+
+**Current version:** 4.9.5
+
+Version and dependency information can be found in:
+
+`gradle/libs.versions.toml`
+
+---
+
+# Official Links
+
+- **Official Website:** https://aryaficial.github.io/pixonical-website/
+- **Latest APK:** https://github.com/aryaficial/pixonical-website/releases/latest/download/Pixonical.apk
+- **All Releases:** https://github.com/aryaficial/pixonical-website/releases
+- **Source Repository:** https://github.com/aryaficial/Pixonical
+
+---
+
+<p align="center">
+
+### Pixonical
+
+*Create. Experiment. Preserve the moment.*
+
+</p>
