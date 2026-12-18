@@ -2,9 +2,9 @@
 
 ### A complete offline media creation and editing studio for Android.
 
-Pixonical is an offline Android media editor bringing together retro digital photography, photo editing, video production, audio editing, PDF utilities, music visualisation and everyday media tools in one application.
+Pixonical is an offline Android media editor that brings together retro digital photography, photo editing, video production, audio editing, PDF utilities, music visualisation and everyday media tools in one application.
 
-Designed around privacy, creative freedom and on-device processing, Pixonical gives you a collection of powerful media tools without depending on cloud services.
+Built around privacy, creative freedom and on-device processing, Pixonical provides a collection of powerful media tools without depending on cloud services.
 
 Pixonical is the evolution of Media Studio 3.0 and retains its original application ID, allowing upgrades over existing installations when signed with the same key.
 
@@ -20,8 +20,8 @@ Pixonical combines multiple creative studios and single-purpose utilities into o
 - Audio editing and processing.
 - PDF creation and page management.
 - Music visualisation and audio-to-video creation.
-- Dedicated tools for image, video and audio processing.
-- Collage and ASCII art creation.
+- Dedicated image, video and audio utilities.
+- Collage and ASCII creation.
 
 **Completely offline.** All media processing takes place locally on the device.
 
@@ -60,13 +60,13 @@ A complete image editing environment with layers, adjustments and creative effec
 - 32 filters.
 - 25 effects.
 - Motion blur, VHS and Pixelate effects.
-- Pixel dithering and colour palettes.
+- Pixel dithering and palettes.
 - Colour extractor.
 - Original-image comparison.
 
 **Text and typography**
 - 24 bundled fonts and 4 device fonts.
-- Text colour and gradients.
+- Text colours and gradients.
 - Bold, italic and alignment.
 - Outlines and shadows.
 - Background boxes.
@@ -108,7 +108,7 @@ A timeline-based video editing environment with multiple creative controls.
 - Beat markers imported from the Audio Editor.
 - Timeline markers and beat-based cutting.
 
-**Export formats and settings**
+**Export**
 - MP4.
 - GIF.
 - Current video frame.
@@ -141,9 +141,9 @@ Tools for editing and processing sound directly on your device.
 - Import beat markers into the Video Editor.
 
 **Export**
-- AAC (.m4a)
-- WAV
-- FLAC
+- AAC (.m4a).
+- WAV.
+- FLAC.
 
 ## 5. PDF Studio
 
@@ -164,7 +164,7 @@ Turn audio into animated videos.
 - 17 animated visualisation styles.
 - Custom colours and picture backgrounds.
 - Titles and progress bars.
-- Multiple aspect ratios: 16:9, 9:16, 1:1 and 4:5.
+- Aspect ratios: 16:9, 9:16, 1:1 and 4:5.
 - 480p to 1440p.
 - 24, 30 and 60 FPS export options.
 
@@ -210,12 +210,10 @@ Create ASCII-style artwork using text-based visual representations.
 Pixonical uses classical image-processing techniques rather than cloud-based or AI-powered background removal.
 
 The implementation uses:
-
 - GrabCut segmentation.
 - Guided filtering.
 
 Available refinement tools:
-
 - Restore.
 - Erase.
 - Magic Tap.
@@ -280,7 +278,6 @@ If media permissions are refused, the Android system file picker remains availab
 Completed files from editors and tools are stored in the application's private storage and listed in **History**.
 
 Users can:
-
 - Save finished files elsewhere using the Save option.
 - Configure an export folder through Settings.
 - Access camera photographs directly from the phone's gallery.
@@ -362,16 +359,16 @@ Pixonical is an Android Studio project using Gradle.
 ./gradlew testDebugUnitTest assembleRelease
 ```
 
+On Windows:
+
+```cmd
+gradlew.bat testDebugUnitTest assembleRelease
+```
+
 The generated release APK is normally located at:
 
 ```text
 app/build/outputs/apk/release/
-```
-
-On Windows, use:
-
-```cmd
-gradlew.bat testDebugUnitTest assembleRelease
 ```
 
 Build success and device compatibility should be verified before publishing a release.
@@ -403,10 +400,10 @@ Version and dependency information can be found in:
 
 # Official Links
 
-- **Official Website:** https://aryaficial.github.io/pixonical-website/
-- **Latest APK:** https://github.com/aryaficial/pixonical-website/releases/latest/download/Pixonical.apk
-- **All Releases:** https://github.com/aryaficial/pixonical-website/releases
-- **Source Repository:** https://github.com/aryaficial/Pixonical
+- **Official Website:** https://aryaficial.github.io/Pixonical-web-release/
+- **Download Latest APK:** https://github.com/aryaficial/Pixonical-web-release/releases/latest/download/Pixonical.apk
+- **All Releases:** https://github.com/aryaficial/Pixonical-web-release/releases
+- **Main Repository:** https://github.com/aryaficial/Pixonical
 
 ---
 
