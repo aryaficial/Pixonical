@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark is the default theme; MainActivity applies the chosen one as soon as it starts. -->
+    <color name="window_frame">#18191D</color>
+    <style name="Theme.MediaStudio" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window_frame</item>
+        <item name="android:statusBarColor">@color/window_frame</item>
+        <item name="android:navigationBarColor">@color/window_frame</item>
+    </style>
+</resources>

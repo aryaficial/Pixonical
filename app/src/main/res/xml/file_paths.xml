@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="outputs" path="outputs/" />
+    <!-- Digicam shots kept inside the app, so that they can be shared. -->
+    <files-path name="digicam" path="digicam/" />
+</paths>
