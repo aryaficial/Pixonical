@@ -1,2 +1,0 @@
-# pixonical
-Pixonical Android Application
